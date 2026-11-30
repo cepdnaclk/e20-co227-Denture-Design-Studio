@@ -8,8 +8,8 @@ const transporter = nodemailer.createTransport({
   service: "Gmail",
   host: "smtp.gmail.com",
   auth: {
-    user: "denturedesignstudio1@gmail.com",
-    pass: "yahy cihs gajv pdnb",
+    user: process.env.GMAIL_USER,
+    pass: process.env.GMAIL_APP_PASSWORD,
   },
 });
 
