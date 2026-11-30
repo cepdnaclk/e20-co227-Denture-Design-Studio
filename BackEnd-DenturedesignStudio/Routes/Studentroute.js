@@ -6,14 +6,14 @@ const bcrypt = require("bcryptjs");
 
 // Function to send verification email
 async function sendVerificationEmail(email, token, userId, user_name) {
-  const transporter = nodemailer.createTransport({
-    service: "Gmail",
-    host: "smtp.gmail.com",
-    auth: {
-      user: "denturedesignstudio1@gmail.com",
-      pass: "yahy cihs gajv pdnb",
-    },
-  });
+ const transporter = nodemailer.createTransport({
+  service: "Gmail",
+  host: "smtp.gmail.com",
+  auth: {
+    user: process.env.GMAIL_USER,
+    pass: process.env.GMAIL_APP_PASSWORD,
+  },
+});
 
   const mailOptions = {
     from: "denturedesignstudio1@gmail.com",
