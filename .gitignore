@@ -1,0 +1,4 @@
+# Environment files may contain secrets; keep local copies out of Git.
+**/.env
+**/.env.*
+!**/.env.example
